@@ -77,7 +77,7 @@ export const Portfolio = ({ skills }: { skills: string[] }) => {
               title="University of Texas at Arlington"
               company="Broadcasting"
               location="Arlington"
-              duration="2012 - 2027"
+              duration="2012 - 2017"
             />
           </div>
         </div>
