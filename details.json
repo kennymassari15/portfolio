@@ -17,19 +17,21 @@
     }
   ],
   "skills": [
-    "java",
-    "angular",
-    "python",
+    "Red Hat",
+    "Linux",
+    "Java",
+    "Angular",
+    "Python",
     "JS/TS",
-    "react",
-    "docker",
-    "microservices",
-    "sql",
-    "mongo",
+    "React",
+    "Docker",
+    "Microservices",
+    "SQL",
+    "Mongo",
     "AWS",
-    "postgres",
-    "nextjs",
-    "testing"
+    "Postgres",
+    "NextJS",
+    "Testing"
   ],
   "projects": [
     {

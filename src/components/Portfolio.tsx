@@ -46,7 +46,7 @@ export const Portfolio = ({ skills }: { skills: string[] }) => {
               logo={COOP}
               title="System Analyst"
               company="Coop Solutions"
-              location="Fort Worth"
+              location="Remote"
               duration="Sept 2019 - April 2022"
             />
             <WorkExperience
@@ -77,7 +77,7 @@ export const Portfolio = ({ skills }: { skills: string[] }) => {
               title="University of Texas at Arlington"
               company="Broadcasting"
               location="Arlington"
-              duration="2018 - 2020"
+              duration="2012 - 2027"
             />
           </div>
         </div>
